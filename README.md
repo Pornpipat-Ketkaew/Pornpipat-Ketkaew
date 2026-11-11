@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Pornpipat 👋
 
-<!--
-**Pornpipat-Ketkaew/Pornpipat-Ketkaew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Computer Engineering student at Chulalongkorn University,
+looking for a summer internship.
 
-Here are some ideas to get you started:
+## 🔧 What I work with
+- **Languages:** Python, C++, HTML/JavaScript (basic)
+- **Game dev:** Unreal Engine (Blueprints)
+- **Hardware:** Arduino
+- **Tools:** Git, GitHub, VS Code, LaTeX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎮 Projects
+- **Python learning game (NSC 2024):** a 2D platformer in Unreal Engine that teaches Python
+  through gameplay. I built the physics, the grid-based world interaction, and the UI/UX.
+
+## 📫 Contact
+- Email: lookmoo10850@gmail.com
