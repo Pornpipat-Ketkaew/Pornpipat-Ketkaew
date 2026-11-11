@@ -7,7 +7,7 @@ looking for a summer internship.
 - **Languages:** Python, C++, HTML/JavaScript (basic)
 - **Game dev:** Unreal Engine (Blueprints)
 - **Hardware:** Arduino
-- **Tools:** Git, GitHub, VS Code, LaTeX
+- **Tools:** Git, GitHub, VS Code
 
 ## 🎮 Projects
 - **Python learning game (NSC 2024):** a 2D platformer in Unreal Engine that teaches Python
