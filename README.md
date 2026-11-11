@@ -1,6 +1,6 @@
 # Hi, I'm Pornpipat 👋
 
-First-year Computer Engineering student at Chulalongkorn University,
+First-year Computer Engineering and Digital Technology (CEDT). student at Chulalongkorn University,
 looking for a summer internship.
 
 ## 🔧 What I work with
