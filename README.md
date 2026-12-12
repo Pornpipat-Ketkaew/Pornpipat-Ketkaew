@@ -12,7 +12,7 @@ Looking for a **software engineering internship for summer 2027**.
 | Project | What it is | Built with | Tested by |
 |---|---|---|---|
 | **[CEDT Lost & Found](https://github.com/Pornpipat-Ketkaew/cedt-lost-found)** · [live](https://cedt-lost-found.vercel.app) | Full-stack site where CEDT students and TAs return lost items to their real owners | React, FastAPI, PostgreSQL | 50 pytest + 11 Vitest |
-| **[CHIP-8 Emulator](https://github.com/Pornpipat-Ketkaew/chip8-emulator)** · [play](https://pornpipat-ketkaew.github.io/chip8-emulator/) | A 1970s computer re-created in C++17, on desktop and in the browser, with a debugger | C++17, SDL2, CMake, WebAssembly | 34 GoogleTest + test-suite ROMs |
+| **[CHIP-8 Emulator](https://github.com/Pornpipat-Ketkaew/chip8-emulator)** · [play](https://pornpipat-ketkaew.github.io/chip8-emulator/) | A 1970s computer re-created in C++, on desktop and in the browser, with a debugger | C++, SDL2, CMake, WebAssembly | 34 GoogleTest + test-suite ROMs |
 | **[PlodNee ปลดหนี้](https://github.com/Pornpipat-Ketkaew/plodnee)** · [live](https://pornpipat-ketkaew.github.io/plodnee/) | Free Thai debt payoff planner; every number stays on your device | React, TypeScript, Vite | 43 Vitest + 30 Playwright |
 | **[Breathe TH](https://github.com/Pornpipat-Ketkaew/Breathe-th)** · [live](https://pornpipat-ketkaew.github.io/Breathe-th/) | PM2.5, a 72-hour forecast and health advice for all 77 provinces of Thailand | JavaScript, SVG, PWA | 28 unit + 26 Playwright |
 
@@ -33,7 +33,7 @@ Every project has CI on every push, CodeQL scanning, a changelog and a README th
 
 | | |
 |---|---|
-| **Languages** | C++17, Python, TypeScript, JavaScript, SQL, HTML/CSS |
+| **Languages** | C++, Python, TypeScript, JavaScript, SQL, HTML/CSS |
 | **Frameworks** | React, FastAPI, SQLAlchemy, SDL2 |
 | **Testing** | GoogleTest, pytest, Vitest, Playwright, axe |
 | **Tools & cloud** | Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL, Vercel, Render, Neon, GitHub Pages |
