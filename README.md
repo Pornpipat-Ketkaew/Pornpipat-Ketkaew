@@ -1,54 +1,53 @@
-# Hi, I'm Pornpipat
+# Pornpipat Ketkaew
 
-I'm a first-year Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University in Bangkok.
-I build small, tested projects and put them online, from a full-stack web app to a C++ emulator that also runs in the browser.
-I'm looking for a **software engineering internship for summer 2027**.
+Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, Bangkok.
+I build software people can open and use, and take each project all the way: plan, build, test, ship.
+
+Looking for a **software engineering internship for summer 2027**.
 
 **[Website](https://pornpipat-ketkaew.github.io)** · **[Resume (PDF)](https://pornpipat-ketkaew.github.io/Pornpipat_Ketkaew_Resume.pdf)** · **[Email](mailto:lookmoo10850@gmail.com)**
 
 ## Projects
 
-### [CEDT Lost & Found](https://github.com/Pornpipat-Ketkaew/cedt-lost-found) · [Live site](https://cedt-lost-found.vercel.app)
+| Project | What it is | Built with | Tested by |
+|---|---|---|---|
+| **[CEDT Lost & Found](https://github.com/Pornpipat-Ketkaew/cedt-lost-found)** · [live](https://cedt-lost-found.vercel.app) | Full-stack site where CEDT students and TAs return lost items to their real owners | React, FastAPI, PostgreSQL | 50 pytest + 11 Vitest |
+| **[CHIP-8 Emulator](https://github.com/Pornpipat-Ketkaew/chip8-emulator)** · [play](https://pornpipat-ketkaew.github.io/chip8-emulator/) | A 1970s computer re-created in C++17, on desktop and in the browser, with a debugger | C++17, SDL2, CMake, WebAssembly | 34 GoogleTest + test-suite ROMs |
+| **[PlodNee ปลดหนี้](https://github.com/Pornpipat-Ketkaew/plodnee)** · [live](https://pornpipat-ketkaew.github.io/plodnee/) | Free Thai debt payoff planner; every number stays on your device | React, TypeScript, Vite | 43 Vitest + 30 Playwright |
+| **[Breathe TH](https://github.com/Pornpipat-Ketkaew/Breathe-th)** · [live](https://pornpipat-ketkaew.github.io/Breathe-th/) | PM2.5, a 72-hour forecast and health advice for all 77 provinces of Thailand | JavaScript, SVG, PWA | 28 unit + 26 Playwright |
 
-A full-stack web app where CEDT students and TAs post and claim lost items, so found items no longer get buried in chat.
-A claimer has to prove ownership with a hidden detail and a private photo, and contact details are shared only after the poster approves.
+**CEDT Lost & Found.** A claimer must prove ownership with a hidden detail only the finder knows and a private photo; contact details are shared only after the finder approves.
+bcrypt, JWT, emailed sign-up codes, login rate limits, GPS stripped from photos. Deployed on Vercel, Render and Neon.
 
-`React` `FastAPI` `PostgreSQL` `JWT` · email verification and login rate limiting · 50 pytest tests on real PostgreSQL + 11 Vitest tests in CI · deployed on Vercel, Render and Neon
+**CHIP-8 Emulator.** 34 of 35 instructions with COSMAC VIP, SUPER-CHIP and XO-CHIP quirk settings. The CPU core has no graphics code, so tests drive it directly.
+CI on Linux, macOS and Windows with sanitizers and a 90% coverage gate; Windows releases and the web build are automatic.
 
-### [Breathe TH](https://github.com/Pornpipat-Ketkaew/Breathe-th) · [Live site](https://pornpipat-ketkaew.github.io/Breathe-th/)
+**PlodNee.** Compares highest-rate-first, smallest-first and minimum-only plans and converts flat installment rates to the real rate.
+No server and no account; a Content Security Policy blocks every network request. Lighthouse 99 performance, 100 accessibility.
 
-An air-quality site in Thai and English that shows PM2.5, a 72-hour forecast and health advice for all 77 provinces of Thailand.
-It uses the official Thai AQI formula, finds the cleanest time of day to go outside, and works offline as an installable app.
+**Breathe TH.** The Pollution Control Department's 2023 Thai AQI on 24-hour averages, the cleanest 2-hour window to go outside, a map of all 77 provinces. About 49 KB, works offline.
 
-`JavaScript` `SVG` `PWA` `Playwright` · 28 unit and 26 end-to-end tests, including accessibility checks · no backend
-
-### [CHIP-8 Emulator](https://github.com/Pornpipat-Ketkaew/chip8-emulator) · [Play in browser](https://pornpipat-ketkaew.github.io/chip8-emulator/)
-
-An emulator of the 1970s CHIP-8 computer, written in C++17 and compiled to WebAssembly, with a debugger in the browser
-(pause, single-step, registers and live disassembly) and quirk settings for the COSMAC VIP, SUPER-CHIP and XO-CHIP.
-
-`C++17` `SDL2` `CMake` `WebAssembly` · 34 GoogleTest tests + the community test-suite ROMs · CI on Linux, macOS and Windows with sanitizers · Windows release builds
+Every project has CI on every push, CodeQL scanning, a changelog and a README that explains how it works.
 
 ## Skills
 
 | | |
 |---|---|
-| **Programming** | C++17, Python, JavaScript, SQL, HTML/CSS |
+| **Languages** | C++17, Python, TypeScript, JavaScript, SQL, HTML/CSS |
 | **Frameworks** | React, FastAPI, SQLAlchemy, SDL2 |
-| **Data & cloud** | PostgreSQL, SQLite, Vercel, Render, Neon, GitHub Pages |
-| **Tools** | Git, GitHub Actions, CMake, Emscripten, GoogleTest, pytest, Vitest, Playwright, Arduino |
-| **AI tools** | Claude Code as a pair programmer, with review and testing of its output |
-| **Languages** | Thai (native), English (TOEIC 875/990, CU-TEP 91/120) |
+| **Testing** | GoogleTest, pytest, Vitest, Playwright, axe |
+| **Tools & cloud** | Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL, Vercel, Render, Neon, GitHub Pages |
+| **Spoken** | Thai (native), English (TOEIC 875/990, CEFR B2; CU-TEP 91/120) |
 
 ## How I build
 
-I use Claude Code as an AI pair programmer. Lost & Found and Breathe TH were built with it from my plans and ideas;
-the CHIP-8 emulator I typed myself while learning, with Claude as a tutor. Each project's page says who did what.
+I use Claude Code as a pair programmer, and as a tutor when I am learning something new. I decide what to build, plan it, review what it writes and test it.
 
-## Currently
-
-Studying data structures and algorithms and digital logic, and improving my three projects.
+- **CHIP-8 Emulator:** core typed by hand while learning, with Claude as tutor; debugger and quirk settings added with Claude.
+- **CEDT Lost & Found:** with Claude Code as pair programmer; I planned the features and data model, and deployed it.
+- **PlodNee:** with Claude Code as pair programmer, on a problem I chose; I set the scope and published it.
+- **Breathe TH:** with Claude Code as pair programmer, from my idea; I chose the design and published it.
 
 ## Contact
 
-Email: [lookmoo10850@gmail.com](mailto:lookmoo10850@gmail.com)
+[lookmoo10850@gmail.com](mailto:lookmoo10850@gmail.com) · [pornpipat-ketkaew.github.io](https://pornpipat-ketkaew.github.io)
