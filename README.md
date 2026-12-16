@@ -15,6 +15,7 @@ Looking for a **software engineering internship for summer 2027**.
 | **[CHIP-8 Emulator](https://github.com/Pornpipat-Ketkaew/chip8-emulator)** · [play](https://pornpipat-ketkaew.github.io/chip8-emulator/) | A 1970s computer re-created in C++, on desktop and in the browser, with a debugger | C++, SDL2, CMake, WebAssembly | 34 GoogleTest + test-suite ROMs |
 | **[PlodNee ปลดหนี้](https://github.com/Pornpipat-Ketkaew/plodnee)** · [live](https://pornpipat-ketkaew.github.io/plodnee/) | Free Thai debt payoff planner; every number stays on your device | React, TypeScript, Vite | 43 Vitest + 30 Playwright |
 | **[Breathe TH](https://github.com/Pornpipat-Ketkaew/Breathe-th)** · [live](https://pornpipat-ketkaew.github.io/Breathe-th/) | PM2.5, a 72-hour forecast and health advice for all 77 provinces of Thailand | JavaScript, SVG, PWA | 28 unit + 26 Playwright |
+| **Mansion Bill** · private repo | Thai app that runs my family's 68-room dormitory: tenants, meter readings, billing, payments, reports | Flutter, Dart, Firebase Firestore | 17 Flutter tests |
 
 **CEDT Lost & Found.** A claimer must prove ownership with a hidden detail only the finder knows and a private photo; contact details are shared only after the finder approves.
 bcrypt, JWT, emailed sign-up codes, login rate limits, GPS stripped from photos. Deployed on Vercel, Render and Neon.
@@ -27,7 +28,9 @@ No server and no account; a Content Security Policy blocks every network request
 
 **Breathe TH.** The Pollution Control Department's 2023 Thai AQI on 24-hour averages, the cleanest 2-hour window to go outside, a map of all 77 provinces. About 49 KB, works offline.
 
-Every project has CI on every push, CodeQL scanning, a changelog and a README that explains how it works.
+**Mansion Bill.** Rent is billed per tenant's check-in cycle, not the calendar month. Firestore keeps data usable offline and synced across devices; Windows first, Android supported. In real use by the family business on 2 PCs since December 2026, still early stage. The repository is private because the app holds real tenant data.
+
+Every public project has CI on every push, CodeQL scanning, a changelog and a README that explains how it works.
 
 ## Skills
 
@@ -36,7 +39,7 @@ Every project has CI on every push, CodeQL scanning, a changelog and a README th
 | **Languages** | C++, Python, TypeScript, JavaScript, SQL, HTML/CSS |
 | **Frameworks** | React, FastAPI, SQLAlchemy, SDL2 |
 | **Testing** | GoogleTest, pytest, Vitest, Playwright, axe |
-| **Tools & cloud** | Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL, Vercel, Render, Neon, GitHub Pages |
+| **Tools & cloud** | Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL, Vercel, Render, Neon, Firebase, GitHub Pages |
 | **Spoken** | Thai (native), English (TOEIC 875/990, CEFR B2; CU-TEP 91/120) |
 
 ## How I build
@@ -47,6 +50,7 @@ I use Claude Code as a pair programmer, and as a tutor when I am learning someth
 - **CEDT Lost & Found:** with Claude Code as pair programmer; I planned the features and data model, and deployed it.
 - **PlodNee:** with Claude Code as pair programmer, on a problem I chose; I set the scope and published it.
 - **Breathe TH:** with Claude Code as pair programmer, from my idea; I chose the design and published it.
+- **Mansion Bill:** Claude wrote almost all of the code; I set the requirements and billing rules, tested it on Windows, set up Firebase and GitHub, and made every decision.
 
 ## Contact
 
