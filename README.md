@@ -28,7 +28,7 @@ No server and no account; a Content Security Policy blocks every network request
 
 **Breathe TH.** The Pollution Control Department's 2023 Thai AQI on 24-hour averages, the cleanest 2-hour window to go outside, a map of all 77 provinces. About 49 KB, works offline.
 
-**Mansion Bill.** Rent is billed per tenant's check-in cycle, not the calendar month. Firestore keeps data usable offline and synced across devices; Windows first, Android supported. In real use by the family business on 2 PCs since December 2026, still early stage. The repository is private because the app holds real tenant data.
+**Mansion Bill.** Rent is billed per tenant's check-in cycle, not the calendar month. Firestore keeps data usable offline and synced across devices; Windows first, Android supported. In daily use by the family business on 2 PCs since December 2026, and still actively developed. The repository is private because the app holds real tenant data.
 
 Every public project has CI on every push, CodeQL scanning, a changelog and a README that explains how it works.
 
