@@ -12,7 +12,7 @@ Looking for a **software engineering internship for summer 2027**.
 | Project | What it is | Built with | Tested by |
 |---|---|---|---|
 | **[CEDT Lost & Found](https://github.com/Pornpipat-Ketkaew/cedt-lost-found)** · [live](https://cedt-lost-found.vercel.app) | Full-stack site where CEDT students and TAs return lost items to their real owners | React, FastAPI, PostgreSQL | 50 pytest + 11 Vitest |
-| **Nudgebook** · [live](https://getnudgebook.com) · private repo | Web app for small bookkeeping firms: each client gets one private link to answer transaction questions, upload documents and approve extra work, with no account | TypeScript, Hono, Cloudflare Workers + D1, React, Tailwind | Cross-tenant isolation test on every non-public route |
+| **Nudgebook** · [live](https://getnudgebook.com) · private repo | Web app for small bookkeeping firms: each client gets one private link to answer transaction questions, upload documents and approve extra work, with no account | TypeScript, Hono, Cloudflare Workers + D1, React, Tailwind | 2,832 unit + API tests, 97.6% line coverage |
 | **[ScamSense](https://github.com/Pornpipat-Ketkaew/scamsense)** · [live](https://scamsense-rust.vercel.app) | Thai/English scam-defense trainer: practise against an AI scammer (fictional banks only), then check suspicious messages | Next.js, TypeScript, PostgreSQL | 49 Vitest + 4 Playwright |
 | **[CHIP-8 Emulator](https://github.com/Pornpipat-Ketkaew/chip8-emulator)** · [play](https://pornpipat-ketkaew.github.io/chip8-emulator/) | A 1970s computer re-created in C++, on desktop and in the browser, with a debugger | C++, SDL2, CMake, WebAssembly | 34 GoogleTest + test-suite ROMs |
 | **[PlodNee ปลดหนี้](https://github.com/Pornpipat-Ketkaew/plodnee)** · [live](https://pornpipat-ketkaew.github.io/plodnee/) | Free Thai debt payoff planner; every number stays on your device | React, TypeScript, Vite | 43 Vitest + 30 Playwright |
@@ -22,7 +22,7 @@ Looking for a **software engineering internship for summer 2027**.
 **CEDT Lost & Found.** A claimer must prove ownership with a hidden detail only the finder knows and a private photo; contact details are shared only after the finder approves.
 bcrypt, JWT, emailed sign-up codes, login rate limits, GPS stripped from photos. Deployed on Vercel, Render and Neon.
 
-**Nudgebook.** A multi-tenant data layer rejects any query without a tenant filter, and every non-public route (85 API routes) needs a cross-tenant isolation test. Passwordless emailed sign-in, authenticator-app two-step and HMAC-signed client links. GitHub Actions with staged deploys, automatic rollback on failed health checks, and encrypted backups with a restore rehearsed on staging. In production since December 2026. Private repository; code walkthrough on request.
+**Nudgebook.** A multi-tenant data layer rejects any query without a tenant filter, and every non-public route (85 API routes) needs a cross-tenant isolation test. Passwordless emailed sign-in, authenticator-app two-step and HMAC-signed client links. GitHub Actions with staged deploys, automatic rollback on failed health checks, and encrypted backups with a restore rehearsed on staging. Automated browser and WCAG 2.2 AA rule checks on every main-branch build. One validated sending path for all email; a redesign with an interactive product example. In production since December 2026. Private repository; code walkthrough on request.
 
 **ScamSense.** Scoring is plain tested code, not the AI; personal data is masked before the model and an output filter removes real links, brands and phone numbers. A rules engine blended with an AI check catches 93% of scams with no false alarms on my own 112-message test set (rules only, F1 0.96; self-made, so real accuracy is lower), and CI fails if it drops. Rate limits, a daily AI budget, delete-my-data.
 
@@ -53,7 +53,7 @@ Every public project has CI on every push, CodeQL scanning, a changelog and a RE
 I use Claude Code as a pair programmer, and as a tutor when I am learning something new. I decide what to build, plan it, review what it writes and test it.
 
 - **CEDT Lost & Found:** with Claude Code as pair programmer; I planned the features and data model, and deployed it.
-- **Nudgebook:** Directed. AI agents (Claude) wrote the code, tests and CI under my direction; I wrote the brief, chose the niche, set a $10 spending limit and approval gates, and approved every merge and the launch.
+- **Nudgebook:** Directed. AI agents (Claude) wrote the code, tests and CI under my direction; I wrote the brief, chose the niche, set a $10 spending limit and approval gates, chose the visual direction, and approved every merge and the launch.
 - **ScamSense:** with Claude Code as pair programmer; I chose the problem, scope and safety rules, and deployed it.
 - **CHIP-8 Emulator:** core typed by hand while learning, with Claude as tutor; debugger and quirk settings added with Claude.
 - **PlodNee:** with Claude Code as pair programmer, on a problem I chose; I set the scope and published it.
