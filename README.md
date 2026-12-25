@@ -42,7 +42,7 @@ Every public project has CI on every push, CodeQL scanning, a changelog and a RE
 
 | | |
 |---|---|
-| **Languages** | C++, Python, TypeScript, JavaScript, SQL, HTML/CSS |
+| **Languages** | C++, Python, TypeScript, JavaScript, Rust, SQL, HTML/CSS |
 | **Frameworks** | React, Next.js, Hono, Tailwind CSS, FastAPI, SQLAlchemy, SDL2 |
 | **Testing** | GoogleTest, pytest, Vitest, Playwright, axe |
 | **Tools & cloud** | Git, GitHub Actions, CodeQL, CMake, Emscripten, Vite, PostgreSQL, Cloudflare Workers + D1, Vercel, Render, Neon, Firebase, GitHub Pages |
